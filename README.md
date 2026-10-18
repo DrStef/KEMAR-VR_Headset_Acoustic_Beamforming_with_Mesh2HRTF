@@ -57,12 +57,11 @@ This repo publishes the meshes, the transfer functions, and example MVDR pattern
 
 **Part II** (this page, first) — KEMAR-style dummy + generic VR headset, four reciprocal point sources on a $2.5 \mathrm{cm}$ line, far-field TFs toward $\mathbf{r}=(1,0,0) \mathrm{m}$, boundary $|p|$, planar beampattern, DI and WNG.
 
+**Part III** — near-field MVDR with a 3-microphone vertical array on the headset, look direction defined by the mouth, transfer functions on a nearfield half-sphere, DI, WNG and 3D beampatterns. That run shows the extra challenges of near-field design: larger secondary lobes and vertical splitting of the main lobe above a few kHz.
+
 **Part I** — rigid sphere $a=0.10 \mathrm{m}$, Ico-4 versus Morse, point source $2 \mathrm{mm}$ off the skin, observers at $10 \mathrm{m}$.
 That run fixes units, standoff, and trust in NumCalc.
 
-**Part III** (later) — near-field beamforming, with three vertical microphones.
-
-**Part IV** (later) —far-field beamforming, planar 3+3 microphone array.
 
 **Links**
 - Company CAD-BEM model: [bloo-audio.com/array51](https://www.bloo-audio.com/array51)
