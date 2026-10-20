@@ -286,9 +286,9 @@ Coordinates (metres):
 - mic 2: (0.128, 0, 0.04625)
 - mic 3: (0.128, 0, 0.07125)
 
-Each NumCalc run gives the transfer function \(H_m(f;\mathbf{r})\) between seat \(m = 1,2,3\) and the field.  
+Each NumCalc run gives the transfer function $H_m(f;\mathbf{r})$ between seat \(m = 1,2,3\) and the mouth.  
 The design look is a fixed direction toward the mouth, not a far-field plane wave.  
-The half-sphere in front of the head is used to plot the pattern and to build the isotropic covariance.
+A half-sphere in front of the head is used to plot the 3D beampatterns and compute the directivity index (DI).
 
 Near-field behaviour is more delicate than the far-field case: the pattern depends on source distance, and a vertical line does not keep a single lobe across the band.
 
